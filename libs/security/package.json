@@ -18,8 +18,8 @@
     "test": "jest --passWithNoTests"
   },
   "dependencies": {
-    "dompurify": "^3.0.0",
-    "jsdom": "^24.0.0"
+    "dompurify": "^3.4.0",
+    "jsdom": "^29.0.2"
   },
   "devDependencies": {
     "@types/dompurify": "^3.0.0",
